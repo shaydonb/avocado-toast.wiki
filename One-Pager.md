@@ -28,5 +28,5 @@ How would money be made from this idea?
     - As features are added, there might be subscription services available at a "Pro" level. This would not be available immediately, since again, capturing market share will be the priority with the MVP (minimum viable product). I also would not want to sell something that is not truly providing tangible value; perhaps that is then best suited for comprehensive budgeting features.
 
 ## Scale of Project
-Will this scale suitably for a senior capstone project that 4 or so students can work on?
+Will this scale suitably for a senior capstone project that 4 or so students can work on through a school year?
 - This is an ambitious project. Between the architecture work, learning the technologies that are decided upon, getting the services working and structured for scalability, and adding features once an early version is running, this could easily keep a team of 4 busy, while also being a highly diverse set of skills to learn as a team. We will also be using a tech stack that is used often in industry, and can thus allow students on the project to control the discussion in an interview scenario by having answers to all the questions about technologies that the company likely already uses.
