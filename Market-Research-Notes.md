@@ -12,12 +12,12 @@
 
 ### Scale Questions
 The scale used will be 0 to 10, 0 being not at all and 10 being a great deal.
-1. On a scale of 1 to 10 how much do you use financial software of any kind?
-2. On a scale of 1 to 10 how much interest do you have in financial planning?
-3. On a scale of 1 to 10 how important is long-term financial success to you?
-4. On a scale of 1 to 10 how important is short-term financial stability to you?
-5. On a scale of 1 to 10 how much do you trust advice from financial advisors?
-6. On a scale of 1 to 10 how much do you trust advice from automated financial services?
+1. On a scale of 0 to 10 how much do you use financial software of any kind?
+2. On a scale of 0 to 10 how much interest do you have in financial planning?
+3. On a scale of 0 to 10 how important is long-term financial success to you?
+4. On a scale of 0 to 10 how important is short-term financial stability to you?
+5. On a scale of 0 to 10 how much do you trust advice from financial advisors?
+6. On a scale of 0 to 10 how much do you trust advice from automated financial services?
 
 ### Quantitative Questions
 1. How often do you use financial calculators? What types of calculators do you use?
