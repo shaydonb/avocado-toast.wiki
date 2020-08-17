@@ -2,13 +2,10 @@
 ## Primary Research
 ### Qualitative Questions
 1. Do you currently use any financial planning tools (retirement, credit score, budgeting, investment, etc)? If so, which ones?
-2. Is there anything you're every curious about with your finances that you would want to more easily investigate?
-3. What are some of your primary financial concerns (retirement, budget, investment, home purchase, taxes)?
-4. What could make your financial planning easier and is of interest to you?
-5. Do you have experience with Mint from Intuit or similar budgeting tool suite? If so, what do you like about it and what might you change?
-6. Do you have experience with Fidelity or similar retirement broker accounts? If so, what do you like about it and what might you change?
-7. Is there any financial planning you do by hand that you might like automated?
-8. Do you enjoy financial planning? Why or why not?
+2. What are some of your primary financial concerns (retirement, budget, investment, home purchase, taxes)?
+3. Do you have experience with Mint from Intuit or similar budgeting tool suite? If so, what do you like about it and what might you change?
+4. Do you have experience with Fidelity or similar retirement broker accounts? If so, what do you like about it and what might you change?
+5. Do you enjoy financial planning? Why or why not?
 
 ### Scale Questions
 The scale used will be 0 to 10, 0 being not at all and 10 being a great deal.
@@ -22,3 +19,5 @@ The scale used will be 0 to 10, 0 being not at all and 10 being a great deal.
 ### Quantitative Questions
 1. How often do you use financial calculators? What types of calculators do you use?
 2. Besides banking/credit card apps, how many finance-related apps or services do you use? How often do you use them?
+
+## Secondary Research
